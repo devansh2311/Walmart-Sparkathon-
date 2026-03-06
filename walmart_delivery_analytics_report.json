@@ -1,0 +1,129 @@
+{
+  "timestamp": "2025-06-28T19:20:44.177297",
+  "kpis": {
+    "delivery_success_rate": 100.0,
+    "average_delivery_time": 31.7,
+    "customer_satisfaction": 4.7,
+    "cost_per_delivery": 8.5,
+    "partner_utilization": 100.0,
+    "peak_hour_capacity": 92,
+    "total_deliveries_today": 3,
+    "total_distance_km": 16.8
+  },
+  "demand_prediction": [
+    {
+      "date": "2025-06-28",
+      "predicted_orders": 44,
+      "zone": "All Zones"
+    },
+    {
+      "date": "2025-06-29",
+      "predicted_orders": 44,
+      "zone": "All Zones"
+    },
+    {
+      "date": "2025-06-30",
+      "predicted_orders": 67,
+      "zone": "All Zones"
+    },
+    {
+      "date": "2025-07-01",
+      "predicted_orders": 67,
+      "zone": "All Zones"
+    },
+    {
+      "date": "2025-07-02",
+      "predicted_orders": 67,
+      "zone": "All Zones"
+    },
+    {
+      "date": "2025-07-03",
+      "predicted_orders": 67,
+      "zone": "All Zones"
+    },
+    {
+      "date": "2025-07-04",
+      "predicted_orders": 67,
+      "zone": "All Zones"
+    }
+  ],
+  "partner_performance": [
+    {
+      "partner_id": 101,
+      "deliveries_completed": 5,
+      "on_time_deliveries": 5,
+      "late_deliveries": 0,
+      "cancelled_deliveries": 0,
+      "total_distance_km": 25.3,
+      "total_earnings": 120.0,
+      "customer_ratings": 5.0,
+      "on_time_rate": 100.0,
+      "avg_distance_per_delivery": 5.06,
+      "avg_earnings_per_delivery": 24.0,
+      "efficiency_score": 214.7
+    },
+    {
+      "partner_id": 102,
+      "deliveries_completed": 4,
+      "on_time_deliveries": 3,
+      "late_deliveries": 1,
+      "cancelled_deliveries": 0,
+      "total_distance_km": 18.7,
+      "total_earnings": 95.0,
+      "customer_ratings": 4.5,
+      "on_time_rate": 75.0,
+      "avg_distance_per_delivery": 4.68,
+      "avg_earnings_per_delivery": 23.75,
+      "efficiency_score": 196.6
+    },
+    {
+      "partner_id": 103,
+      "deliveries_completed": 6,
+      "on_time_deliveries": 6,
+      "late_deliveries": 0,
+      "cancelled_deliveries": 0,
+      "total_distance_km": 30.1,
+      "total_earnings": 140.0,
+      "customer_ratings": 5.0,
+      "on_time_rate": 100.0,
+      "avg_distance_per_delivery": 5.02,
+      "avg_earnings_per_delivery": 23.33,
+      "efficiency_score": 214.9
+    }
+  ],
+  "customer_analytics": [
+    {
+      "customer_count": 0,
+      "avg_lifetime_value": NaN,
+      "avg_orders": NaN,
+      "walmart_plus_members": 0
+    },
+    {
+      "customer_count": 0,
+      "avg_lifetime_value": NaN,
+      "avg_orders": NaN,
+      "walmart_plus_members": 0
+    },
+    {
+      "customer_count": 0,
+      "avg_lifetime_value": NaN,
+      "avg_orders": NaN,
+      "walmart_plus_members": 0
+    },
+    {
+      "customer_count": 2,
+      "avg_lifetime_value": 1675.25,
+      "avg_orders": 56.0,
+      "walmart_plus_members": 0
+    }
+  ],
+  "zone_analytics": [],
+  "insights": [
+    {
+      "type": "success",
+      "title": "Excellent Performance",
+      "message": "All key metrics are performing well. Consider expanding service areas or adding more partners.",
+      "priority": "low"
+    }
+  ]
+}

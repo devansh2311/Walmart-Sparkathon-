@@ -1,0 +1,5 @@
+zone_id,order_type,base_price,peak_hour_surcharge,weather_surcharge,distance_surcharge_per_km,weight_surcharge_per_kg,created_at
+Z001,standard,5.00,2.00,1.00,0.50,0.20,2024-01-01
+Z001,express,8.00,3.00,1.50,0.70,0.30,2024-01-01
+Z002,standard,4.50,1.50,1.00,0.45,0.18,2024-01-01
+Z003,standard,6.00,2.50,1.20,0.60,0.25,2024-01-01 

@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,phone,address,city,state,zip_code,lat,lng,zone,walmart_plus_member,membership_expiry,preferred_delivery_time,delivery_instructions,payment_methods,created_at,last_order_date,total_orders,lifetime_value
+C001,Alice,Johnson,alice.johnson@email.com,212-555-0101,123 Park Ave,New York,NY,10001,40.7505,-73.9934,Manhattan,True,2025-12-31,18:00-20:00,Leave at door,["credit_card","walmart_pay"],2024-01-01,2024-07-25,45,1250.50
+C002,Bob,Smith,bob.smith@email.com,212-555-0102,456 Broadway,New York,NY,10002,40.7205,-73.9904,Manhattan,True,2025-12-31,12:00-14:00,Ring doorbell,["credit_card"],2024-01-15,2024-07-26,32,890.75
+C003,Carol,Williams,carol.williams@email.com,718-555-0103,789 Bedford Ave,Brooklyn,NY,11201,40.7021,-73.9872,Brooklyn,False,,14:00-16:00,Call when arriving,["cash"],2024-02-01,2024-07-24,18,450.25
+C004,David,Brown,david.brown@email.com,718-555-0104,321 Atlantic Ave,Brooklyn,NY,11201,40.6905,-73.9851,Brooklyn,True,2025-12-31,16:00-18:00,Leave with doorman,["credit_card","walmart_pay"],2024-02-15,2024-07-27,67,2100.00
+C005,Eva,Davis,eva.davis@email.com,718-555-0105,654 Queens Blvd,Queens,NY,11101,40.7589,-73.9851,Queens,False,,10:00-12:00,Contactless delivery,["credit_card"],2024-03-01,2024-07-23,12,320.50 

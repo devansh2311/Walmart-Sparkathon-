@@ -1,0 +1,17 @@
+partner_id,name,vehicle_type,capacity_kg,current_lat,current_lng,zone,is_available
+DP0001,Partner_1,EV,15,28.6226,77.222155,North Delhi,True
+DP0002,Partner_2,bike,25,28.622902,77.296403,West Delhi,True
+DP0003,Partner_3,van,15,28.634305,77.249027,Central Delhi,True
+DP0004,Partner_4,van,40,28.630415,77.206568,North Delhi,True
+DP0005,Partner_5,van,25,28.619045,77.259739,North Delhi,True
+DP0006,Partner_6,EV,40,28.604959,77.270178,North Delhi,True
+DP0007,Partner_7,van,25,28.621503,77.288809,West Delhi,True
+DP0008,Partner_8,van,25,28.620799,77.209509,East Delhi,True
+DP0009,Partner_9,van,15,28.64768,77.268682,Central Delhi,True
+DP0010,Partner_10,EV,25,28.604662,77.209656,South Delhi,True
+DP0011,Partner_11,bike,20,28.612345,77.234567,South Delhi,True
+DP0012,Partner_12,EV,30,28.623456,77.245678,South Delhi,True
+DP0013,Partner_13,van,35,28.634567,77.256789,South Delhi,True
+DP0014,Partner_14,bike,15,28.645678,77.267890,South Delhi,True
+DP0015,Partner_15,EV,25,28.656789,77.278901,East Delhi,True
+

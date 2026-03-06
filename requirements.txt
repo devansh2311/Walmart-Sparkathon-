@@ -1,0 +1,14 @@
+streamlit   
+pandas
+numpy
+plotly
+folium
+haversine
+scikit-learn
+holidays
+openrouteservice
+streamlit-folium
+ortools
+python-dotenv
+SQLAlchemy
+matplotlib 
